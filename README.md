@@ -14,4 +14,4 @@ A phone-friendly companion / full digital version of the party game **Articulate
 A single self-contained `index.html` with no build step or server. It works offline once loaded.
 
 ## English and Korean
-Tap **EN / 한국어** to switch. Rules, buttons and cards all change, and the Korean deck has its own people, places and phrases. The choice is saved in the browser and shared with the other games on the same site. `?lang=ko` or `?lang=en` in the address overrides it, and a first visit follows the phone's language.
+Tap **EN / 한국어** to switch. Rules, buttons and cards all change, and the Korean deck has its own people, places and phrases. The choice is saved in the browser and shared with the other games on the same site. `?lang=ko` or `?lang=en` in the address overrides it, and a first visit starts in English.
